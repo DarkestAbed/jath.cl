@@ -1,0 +1,12 @@
+[project]
+name = "jath-cl"
+version = "0.1.0"
+description = "jath.cl — technical bilingual blog"
+requires-python = ">=3.13"
+dependencies = [
+    "mistune>=3.0",
+    "python-fasthtml>=0.12.50",
+    "python-frontmatter>=1.1.0",
+    "uvicorn>=0.42.0",
+    "pygments>=2.18",
+]
