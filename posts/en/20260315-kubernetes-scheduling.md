@@ -2,7 +2,7 @@
 title: "How Kubernetes Decides Where to Run a Pod"
 date: 2026-03-15
 author: jath
-published: true
+published: false
 slug: kubernetes-scheduling
 description: "A walkthrough of the kube-scheduler pipeline: predicates, priorities, and why your Pod ended up on that node."
 tags:

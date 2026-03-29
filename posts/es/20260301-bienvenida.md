@@ -16,21 +16,23 @@ Este blog existe porque escribir es la forma más honesta de verificar que realm
 
 ## Por qué otro blog técnico
 
-Hay miles de blogs de tecnología. La mayoría están optimizados para SEO, no para el lector. Aquí el objetivo es distinto: artículos largos, densos, que asuman que el lector sabe leer código y quiere entender el *porqué*, no solo el *cómo*.
+Hay miles de blogs de tecnología. La mayoría están optimizados para SEO, no para el lector. Aquí el objetivo es distinto: ideas escritas en extenso, con vueltas innecesarias, como una conversación. Porque siento mucho que eso falta: una _conversación_.
 
-El contenido será en español primero. El inglés existe como segunda opción para artículos donde tiene sentido.
+Siempre pensé en escribir en inglés. Mal que mal, es el idioma en el que toda la tecnología se escribe. Pero aquí, en este lugar, se habla español; como primer idioma, al menos.
 
 ## Stack
 
+Este blog es una pequeña proeza técnica, también. No tiene un CMS detrás, es todo código y nada WYSIWYG.
+
 El sitio está construido con:
 
-- **Python 3.13** — lenguaje base
+- **Python 3.13**
 - **FastHTML** — servidor web que genera HTML directamente desde Python
 - **PicoCSS** — base de estilos mínima y accesible
 - **Mistune** — parser de Markdown con soporte para tablas y listas de tareas
 - **Pygments** — syntax highlighting en el servidor, sin JavaScript
 
-No hay framework de JavaScript. No hay base de datos. Los posts son archivos `.md` con frontmatter YAML.
+No hay framework de JavaScript. No hay base de datos. Los posts son archivos de texto plano que se parsean en tiempo de compilación.
 
 ```python
 # Así se ve el cargador de posts
@@ -52,7 +54,9 @@ def load_posts(lang: str) -> list[dict]:
 
 ## Qué viene
 
-- Artículos sobre Kubernetes, infraestructura, y sistemas distribuidos
-- Python profundo: descriptores, metaclases, el intérprete
+- Artículos sobre infraestructura, tecnología moderna y sistemas de ayer y hoy
+- Harto de Python
 - Herramientas de línea de comandos y automatización
 - Ocasionalmente: reflexiones sobre el oficio de escribir software
+
+Bienvenidos a mi pequeña casita técnica en internet.

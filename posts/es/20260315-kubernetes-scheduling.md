@@ -16,13 +16,13 @@ toc: true
 
 Cuando ejecutas `kubectl apply -f pod.yaml`, el Pod aparece en algún nodo del clúster. Parece magia. No lo es. Hay un proceso determinista detrás, y entenderlo te permite predecir —y controlar— dónde aterrizan tus cargas de trabajo.
 
-## El kube-scheduler
+## El _kube-scheduler_
 
 El `kube-scheduler` es un proceso independiente del control plane. Su única responsabilidad es asignar Pods a nodos. No los ejecuta, no los monitorea: solo decide el `spec.nodeName`.
 
 El loop principal es simple en concepto:
 
-```
+```text
 1. Observa la cola de Pods sin nodo asignado
 2. Para cada Pod, filtra los nodos que NO pueden ejecutarlo
 3. Entre los nodos restantes, puntúa y elige el mejor
