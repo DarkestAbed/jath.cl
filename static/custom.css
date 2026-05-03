@@ -376,8 +376,10 @@ nav.site-nav {
   flex: 1;
   min-width: 0;
   max-width: 72ch;
+  width: 100%;
   font-size: 1.0rem;
   line-height: 1.8;
+  overflow-wrap: break-word;
 }
 
 .post-body h2 {
@@ -465,6 +467,7 @@ nav.site-nav {
 .code-block {
   position: relative;
   margin: 1.5rem 0;
+  max-width: 100%;
 }
 
 .code-lang {
@@ -598,6 +601,7 @@ footer.site-footer p {
 /* ── Responsive ── */
 @media (max-width: 800px) {
   .post-layout { flex-direction: column; gap: 1.5rem; }
+  .post-body { max-width: 100%; }
   .toc-nav {
     position: static;
     width: 100%;
